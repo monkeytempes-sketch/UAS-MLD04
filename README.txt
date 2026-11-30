@@ -11,7 +11,7 @@ Aplikasi telah di-deploy menggunakan Vercel dan dapat diakses melalui tautan ber
 <<<<<<< Updated upstream
 https://mld-4.vercel.app/
 =======
-**https://mld-4.vercel.app/**
+**https://mld-4.vercel.app/
 >>>>>>> Stashed changes
 
 Pengguna dapat membuka aplikasi melalui browser untuk mencoba fitur identifikasi penulis tulisan tangan tanpa perlu menjalankan server secara lokal.
